@@ -33,7 +33,7 @@ Post lengkap + screenshot: https://patchpoint.web.id/mods/pokemon-x
 > **Yang perlu disiapkan**
 >
 > - 📌 Wajib Pokémon X Title ID `0004000000055D00` + update v1.5 persis. Pasang game dulu, baru update. Region EUR/USA/Jepang Title ID-nya sama, semua bisa. Versi update lain nggak didukung.
-> - 🕹️ Emulator Azahar, atau 3DS asli dengan Luma CFW.
+> - 🕹️ Emulator Azahar, atau 3DS asli dengan CFW Luma.
 > - 💾 Backup save data dulu sebelum pasang (jika ada).
 > - 🌐 Di dalam game pilih bahasa English, karena slot English yang diganti mod ini.
 > - 🎮 Copy game sendiri, isinya file mod saja, tanpa ROM.
@@ -47,7 +47,7 @@ Post lengkap + screenshot: https://patchpoint.web.id/mods/pokemon-x
 - English QoL-only: `PokemonX-QoLonly-Patchpoint-Azahar.zip`
 - English QoL-only + 60FPS: `PokemonX-QoLonly-Patchpoint-Azahar-60FPS.zip`
 
-**Konsol (3DS asli, Luma CFW)**
+**Konsol (3DS asli, CFW Luma)**
 
 - Bahasa Indonesia + QoL: `PokemonX-ModIndoQoL-Patchpoint-3DS.zip`
 - Bahasa Indonesia + QoL + 60FPS: `PokemonX-ModIndoQoL-Patchpoint-3DS-60FPS.zip`
@@ -71,7 +71,7 @@ Varian 60FPS memaksa mode 60FPS bawaan game. Animasi bisa terasa lebih cepat, sc
 7. Buka game, pilih bahasa English. Kalau mod belum tampil, restart game-nya.
 8. Buat copot mod: hapus atau rename folder `0004000000055D00` di `load/mods`, lalu restart. Save nggak hilang.
 
-## Cara pasang 3DS asli (Luma CFW)
+## Cara pasang 3DS asli (CFW Luma)
 
 1. Backup save data dulu sebelum pasang (jika ada).
 2. Pastikan Pokémon X dan update v1.5 sudah terpasang. Game dulu, baru update.
